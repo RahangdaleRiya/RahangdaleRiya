@@ -28,6 +28,7 @@ This code belongs to my employers, so here is what it does. Longer case studies 
 | Project | What it does | Built with |
 |---|---|---|
 | [agent-eval-harness](https://github.com/RahangdaleRiya/agent-eval-harness) | Regression tests for LLM agents: scores answers, retrieval and tool use, and fails the build when quality drops | LangGraph, LangChain, LangSmith |
+| [telecom-graphrag](https://github.com/RahangdaleRiya/telecom-graphrag) | Troubleshoots network outages by following a knowledge graph from customer to failure, with a source for every step | LangGraph, Neo4j, FastAPI, Redis |
 | [Customer support agent](https://github.com/RahangdaleRiya/chatbot/tree/main/customer_support_agent) | Separate services for chat, knowledge base, Jira tickets and feedback | FastAPI, LangChain, PostgreSQL, Docker |
 | [RAG API](https://github.com/RahangdaleRiya/Taza_Bot) | Retrieval service on local models that filters weak matches and returns a confidence score | FastAPI, FAISS, Ollama |
 
